@@ -17,3 +17,11 @@ The images are 1172 x 1147 pixels and saved in the jpg format.
 
 ## File format
 It is generally recommended to use jpg or webp format for images due to their high compression rate which enables faster loading times and such better SEO. webp will typically offer better compression in my personal experience but this may not always be the case for every image.
+
+## Tools
+
+Recommended free tools for image manipulation:
+- [GIMP](https://www.gimp.org/downloads/)
+- [paint.net](https://www.getpaint.net/download.html)
+
+When resizing or downsampling multiple images, you can save time by using [Windows PowerToys](https://learn.microsoft.com/de-de/windows/powertoys/) which includes a simple but effective tool for batch resizing.
